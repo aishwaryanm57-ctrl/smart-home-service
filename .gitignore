@@ -1,1 +1,9 @@
 node_modules
+# Environment variables
+server/.env
+client/.env
+.env
+
+# Dependencies and build files
+node_modules/
+dist/
